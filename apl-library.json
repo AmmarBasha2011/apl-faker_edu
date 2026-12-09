@@ -1,20 +1,20 @@
 {
-  "name": "faker_edu",
-  "package": "faker-edu",
-  "version": "1.0.0",
-  "title": "مكتبة faker_edu — مكتبة faker_edu للغة APL للغة APL",
-  "description": "مكتبة faker_edu للغة APL. كلمات عربية للغة APL تلف حزمة faker_edu.",
-  "entry": "faker_edu_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "faker-edu"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "faker_edu"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-faker_edu"
+ "name": "faker_edu",
+ "package": "faker-edu",
+ "version": "1.0.0",
+ "title": "مكتبة faker_edu للغة APL",
+ "description": "مكتبة faker_edu للغة APL. كلمات عربية للغة APL تلف حزمة faker_edu.",
+ "entry": "faker_edu_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "faker-edu"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "faker_edu"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-faker_edu"
 }
